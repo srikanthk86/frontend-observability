@@ -1,0 +1,2 @@
+# frontend-observability
+Error Logging
